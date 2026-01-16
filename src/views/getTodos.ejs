@@ -1,0 +1,11 @@
+<h1>Todos ro'yxati</h1>
+
+<ul>
+  <% if (todos.length == 0) { %>
+    <li>Hech qanday todo yo'q</li>
+  <% } else { %>
+    <% todos.forEach(todo => { %>
+      <li><%- todo.title %> - <%= todo.dueDate %></li>
+    <% }) %>
+  <% } %>
+</ul>

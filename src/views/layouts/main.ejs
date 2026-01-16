@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title || "Todos App" %></title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    nav { background: #333; padding: 10px 20px; }
+    nav a { color: white; text-decoration: none; margin-right: 15px; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container { padding: 20px; }
+  </style>
+</head>
+<body>
+
+  <%- include("../partials/navbar") %>
+
+  <div class="container">
+    <%- body %>
+  </div>
+
+</body>
+</html>
